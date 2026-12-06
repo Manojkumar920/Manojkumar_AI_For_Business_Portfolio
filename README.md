@@ -22,3 +22,5 @@ Project 4 Chapter 6: Decision Trees<br>
 Project 5 Chapter 8: Dimensionality Reduction<br>
 Project 6 Chapter 10: Artificial Neural Networks<br>
 Project 7 Chapter 16: Natural Language Processing<br>
+
+https://drive.google.com/drive/u/0/folders/1YaPJkLg5sjOUH6FjStqTyoHV6WPwq2BH
